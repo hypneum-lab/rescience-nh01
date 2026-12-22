@@ -38,7 +38,7 @@ rescience-nh01/
 │   ├── metadata.yaml          ReScience metadata (template fields)
 │   ├── article.md             Markdown source of the article (edit this)
 │   ├── content.tex            generated: pandoc -f markdown --biblatex article.md, \autocite → \supercite
-│   ├── bibliography.bib       11 entries (8 at the freeze, 3 added in v2)
+│   ├── bibliography.bib       39 entries (8 at the freeze, the others added since)
 │   ├── figures/               figure-pilot.png (= data/nh01/figure.png); figure-{confirmatory,correlated}.png
 │   │                          rendered by code/scripts/publication_figures.py from data/*/cells.jsonl.gz;
 │   │                          v2: figure-diagonal.png by code/scripts/figure_diagonal_ablation.py
