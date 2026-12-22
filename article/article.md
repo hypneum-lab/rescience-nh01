@@ -43,6 +43,17 @@ $\alpha_c(0) \simeq 0.138$ to $\alpha_c \simeq 1.07$ as $t \to \infty$,
 the excess over Gardner's bound being attributed to replica-symmetry
 breaking. No capacity curve is measured by Monte Carlo in the original: the
 simulations verify magnetisations, fields and basins against the theory.
+After the freeze of this replication, Stojnic [@stojnic2026rdt] re-derived
+$\alpha_c(t)$ for the same kernel by random duality theory, with $j = i$
+excluded from the update (his Eq. 3). His first-level estimates are
+$\alpha_c \approx 0.1379$ at $t = 0$, $0.75$ at $t = 5$, $1.0595$ at
+$t = 200$ and $1.07$ as $t \to \infty$. In simulations at $n = 4\,000$
+and $t = 200$, started at overlap 0.998 with a stored pattern, he reports
+a sharp transition near $\alpha \approx 1.06$ and adds that this "could
+be an artifact that happens for finite dimensions" (Secs. 1.2 and 4.2;
+arXiv:2612.07754v1, HTML version, which has no page numbers). His capacity
+is that of a basin close to the pattern, not our noisy-cue estimator, so
+his values cannot be compared directly with ours.
 
 We independently implement the published kernel and *partially*
 replicate its qualitative claims at finite size ($N \le 1\,000$) with a new,
@@ -236,9 +247,9 @@ no single step exceeded 0.05.
    diagonal raises the one-step magnetisation from
    $\operatorname{erf}(1/\sqrt{2\alpha})$ to
    $\operatorname{erf}((1+\alpha)/\sqrt{2\alpha})$ (footnote 3). Table
-   \ref{tbl:conv} lists fourteen further texts, from the same school and
-   outside it. Two of them compare the two conventions, for the Hebbian
-   kernel only. Folli, Leonetti and Ruocco [@folli2017maximum] keep the
+   \ref{tbl:conv} lists sixteen further texts, from the same school and
+   outside it. Three of them compare the two conventions: two for the
+   Hebbian kernel only, one for the centered pseudo-inverse rule. Folli, Leonetti and Ruocco [@folli2017maximum] keep the
    diagonal and test whether each stored pattern is a fixed point after
    one parallel sign update: the diagonal adds $P$ coherent terms to the
    local field ($N + P - 1$ instead of $N - 1$; Sec. 3.1 and footnote 2,
@@ -341,6 +352,8 @@ capacity ratio. {#tbl:conv}
 | Alemanno 2026 [@alemanno2026attention] | zero in the pairwise model; in the exponential model the self-coupling, "the exponential-model analogue of the diagonal term $J_{ii}$", is kept | Definition 3, p. 3; p. 6; p. 7 |
 | Barra 2008 [@barra2008thesis] | diagonal terms added to a cavity Hamiltonian give a contribution independent of the spins that vanishes after the disorder average (equilibrium, no dynamics) | Eq. (3.134), p. 97 |
 | Folli, Leonetti, Ruocco 2017 [@folli2017maximum] | kept, compared with zero for the Hebbian kernel (one-step stability of stored patterns) | pp. 3, 6 |
+| Stojnic 2026 [@stojnic2026rdt], dreaming kernel $J(t)$ | zero in the update ($j \neq i$); kept in the energy $-x^{\mathsf T} \mathcal{G} x$ used for the capacity analysis; the two conventions are not compared | Eqs. (3), (4), arXiv:2612.07754v1 (HTML) |
+| Doi, Ohzeki, Ricci-Tersenghi 2026 [@doi2026daydreaming], biased patterns | zero in the main text ($\widetilde J_{ii} = 0$); kept, compared with zero, for the centered pseudo-inverse rule at $\alpha = 0.4$, $N = 500$: keeping it "does not improve the retrieval performance drastically", the self-coupling acting as "an inertia-like contribution" that "can also hold erroneous neurons in noisy initial states" (retrieval maps, no capacity value) | Sec. 3.3; Appendix B, Eq. (21), Fig. 7, arXiv:2604.19258v2 (HTML) |
 | Vinci, Galluzzi, Mattia 2025 [@vinci2025beyond] | kept ($J_{ii} = g\alpha$), compared with zero for the Hebbian kernel (graded units); recall criterion $\lvert m_1\rvert > 5\sqrt{v/N}$, not comparable with ours; cite the replicated article as made unnecessary by autapses | Fig. 3, p. 5; p. 6; Fig. 7, p. 9; p. 10 |
 
 # Results
@@ -555,7 +568,12 @@ self-coupling removed and a noisy cue, the finite-size capacity is not
 monotone in $t$: it peaks at $t^* = 7$ and loses 0.088 [0.082, 0.092] by
 $t = 100$. This does not contradict the mean-field $\alpha_c(t)$: our
 noisy-cue threshold differs from the equilibrium retrieval boundary of the
-theory. We
+theory. For the same kernel and $J_{ii} = 0$ in the update, Stojnic
+[@stojnic2026rdt] obtains capacity estimates that rise with $t$ (his
+Fig. 1) and states, for finite $n$, that basins of attraction "do get
+smaller as $t$ increases" (Sec. 1.2); his simulations, at $n = 4\,000$,
+start at overlap 0.95 ($t = 1$) and 0.998 ($t = 200$) with a stored
+pattern (Sec. 4.2.2) and use neither our 10 % cue nor our estimator. We
 observe a lower empirical capacity at $t = 100$ than at the grid optimum
 $t = 7$ without measuring basin sizes or isolating the cause (self-coupling
 removal, cue noise, asynchronous dynamics, finite $N$). The original article
@@ -838,3 +856,7 @@ Claude Code (Anthropic) was used as a tool for the code, the documentation and d
 - [@marinari2026clipping] Marinari E., Rossi S., Zamponi F. (2026).
   Dreaming improves memorization in a Hopfield model with bounded
   synaptic strength. arXiv:2603.09384.
+- [@stojnic2026rdt] Stojnic M. (2026). Capacity of dreaming Hopfield
+  dynamics – an RDT view. arXiv:2612.07754.
+- [@doi2026daydreaming] Doi M., Ohzeki M., Ricci-Tersenghi F. (2026).
+  Daydreaming algorithm for biased patterns. arXiv:2604.19258.
