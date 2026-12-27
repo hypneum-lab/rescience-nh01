@@ -186,3 +186,7 @@ The ReScience template files in `article/` keep their own licences
 - Upstream repository: https://github.com/hypneum-lab/nerve-wml
 - Original article: https://doi.org/10.1016/j.neunet.2019.01.006 · https://arxiv.org/abs/1810.12217
 - ReScience C: https://rescience.github.io/write/ · https://github.com/ReScience/submissions
+
+## Agent handoff
+
+See the [agent handoff](docs/hypneum-agent-handoff-2026-12-27.md) for the frozen-submission boundary and reproduction checks.
