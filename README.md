@@ -27,6 +27,10 @@ $T = 0.2$. Both $N = 1\,000$ runs were reproduced on the original host from a cl
 clone at the tagged commit with identical non-timing cell values (9 120/9 120
 and 29 640/29 640 cells).
 
+![Dream / Hebb capacity ratio. T = 0 · t = 10 · seeds 200–209 · same convention in both kernels. Zero diagonal 3.90 [3.86, 3.94]. Keep diagonal 1.90 [1.86, 1.95]. 95% seed bootstrap intervals. D4 is a separate comparison from D2.](docs/assets/hypneum-overview.svg)
+
+[Source table](article/article.md) · [Compare D2 and D4 seed lists](docs/hypneum-agent-handoff-2026-12-27.md)
+
 ## Layout
 
 ```
@@ -186,3 +190,7 @@ The ReScience template files in `article/` keep their own licences
 - Upstream repository: https://github.com/hypneum-lab/nerve-wml
 - Original article: https://doi.org/10.1016/j.neunet.2019.01.006 · https://arxiv.org/abs/1810.12217
 - ReScience C: https://rescience.github.io/write/ · https://github.com/ReScience/submissions
+
+## Agent handoff
+
+See the [agent handoff](docs/hypneum-agent-handoff-2026-12-27.md) to distinguish the original D2 estimate from the paired D4 self-coupling comparison and to locate the reproduction checks.
