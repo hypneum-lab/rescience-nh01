@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="386" viewBox="0 0 1040 386" role="img" aria-labelledby="title description">
+<title id="title">NH-01   /   D4 ABLATION · Dream / Hebb capacity ratio</title><desc id="description">Dream / Hebb capacity ratio. T = 0 · t = 10 · seeds 200–209 · same convention in both kernels. Zero diagonal 3.90 [3.86, 3.94]. Keep diagonal 1.90 [1.86, 1.95]. 95% seed bootstrap intervals. D4 is a separate comparison from D2.</desc>
+<rect x="1" y="1" width="1038" height="384" rx="22" fill="#fbfcfe" stroke="#cdd7de" stroke-width="2"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<g transform="translate(32 16) scale(.66)"><rect width="128" height="128" rx="30" fill="#42253b"/><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 48A38 38 0 0 1 98 46L102 27M98 46 77 43" stroke="#ffba81" stroke-width="10"/>
+    <path d="M98 80A38 38 0 0 1 30 82L26 101M30 82 51 85" stroke="#f7fbff" stroke-width="10"/>
+    <path d="M64 49 79 64 64 79 49 64Z" fill="#ffba81"/>
+  </g></g>
+<text x="138" y="43" fill="#00675b" font-size="22" font-weight="700">NH-01   /   D4 ABLATION</text>
+<text x="136" y="92" fill="#112a40" font-size="40" font-weight="700">Dream / Hebb capacity ratio</text>
+<text x="32" y="131" fill="#112a40" font-size="25" font-weight="400">T = 0 · t = 10 · seeds 200–209 · same convention in both kernels</text>
+<text x="32" y="352" fill="#112a40" font-size="24" font-weight="400">95% seed bootstrap intervals. D4 is a separate comparison from D2.</text>
+<path d="M270 153 V273" stroke="#cdd7de" stroke-width="2"/>
+<text x="264" y="301" fill="#112a40" font-size="21" font-weight="400">0</text>
+<path d="M367 153 V273" stroke="#586a83" stroke-width="2"/>
+<text x="361" y="301" fill="#112a40" font-size="21" font-weight="400">1</text>
+<path d="M464 153 V273" stroke="#cdd7de" stroke-width="2"/>
+<text x="458" y="301" fill="#112a40" font-size="21" font-weight="400">2</text>
+<path d="M561 153 V273" stroke="#cdd7de" stroke-width="2"/>
+<text x="555" y="301" fill="#112a40" font-size="21" font-weight="400">3</text>
+<path d="M658 153 V273" stroke="#cdd7de" stroke-width="2"/>
+<text x="652" y="301" fill="#112a40" font-size="21" font-weight="400">4</text>
+<text x="32" y="191" fill="#112a40" font-size="25" font-weight="700">Zero diagonal</text>
+<path d="M644.4200000000001 183 H652.1800000000001 M644.4200000000001 172 v22 M652.1800000000001 172 v22" stroke="#00675b" stroke-width="4"/>
+<circle cx="648.3" cy="183" r="8" fill="#00675b"/>
+<text x="702" y="191" fill="#00675b" font-size="24" font-weight="700">3.90  [3.86, 3.94]</text>
+<text x="32" y="255" fill="#112a40" font-size="25" font-weight="700">Keep diagonal</text>
+<path d="M450.42 247 H459.15 M450.42 236 v22 M459.15 236 v22" stroke="#6b3684" stroke-width="4"/>
+<circle cx="454.29999999999995" cy="247" r="8" fill="#6b3684"/>
+<text x="702" y="255" fill="#6b3684" font-size="24" font-weight="700">1.90  [1.86, 1.95]</text>
+</g>
+</svg>

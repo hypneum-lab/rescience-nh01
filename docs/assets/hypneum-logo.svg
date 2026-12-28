@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" role="img" aria-labelledby="name">
+  <title id="name">ReScience NH-01 · Hypneum Lab</title>
+  <rect width="128" height="128" rx="30" fill="#42253b"/><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 48A38 38 0 0 1 98 46L102 27M98 46 77 43" stroke="#ffba81" stroke-width="10"/>
+    <path d="M98 80A38 38 0 0 1 30 82L26 101M30 82 51 85" stroke="#f7fbff" stroke-width="10"/>
+    <path d="M64 49 79 64 64 79 49 64Z" fill="#ffba81"/>
+  </g>
+</svg>
